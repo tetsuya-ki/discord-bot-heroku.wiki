@@ -2,14 +2,15 @@
 - discordのアカウントを持っていること
 - BOTを招待するサーバーの**管理者**であること
 
-# BOTアカウントの作成
+# 作業手順
+## BOTアカウントの作成
 
 1. [Web版のdiscord](https://discord.com/)にログインし、[applications](https://discord.com/developers/applications)を開く
 2. **NewApplication**ボタンを押し、BOTの名前を決めてCreateする
 3. **Bot**タブへ移動し、**Add Bot**ボタンを押下し、Botユーザーを作成
 4. **Bot**タブのTOKENの項にある、**Copy**ボタンを押下し、トークンを取得する（.envにこれを貼り付ける！/流出させないように気をつけてください！！）
 
-# BOTアカウントの招待
+## BOTアカウントの招待
 
 0. 作成から実施している前提で説明
 1. **OAuth2**タブへ移動し、**scopes**下にある**bot**チェックボックスを選択(次項で説明する、**BOT PERMISSIONS**のチェックボックスが表示される)
