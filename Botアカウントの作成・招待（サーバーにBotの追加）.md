@@ -1,9 +1,10 @@
 # 前提
 - discordのアカウントを持っていること
-- BOTを招待するサーバーの**管理者**であること
+- Botを招待するサーバーの**管理者**であること
 
 # 作業手順
-## BOTアカウントの作成
+
+## Botアカウントの作成
 
 1. [Web版のdiscord](https://discord.com/)にログインし、[applications](https://discord.com/developers/applications)を開く
 2. **NewApplication**ボタンを押し、BOTの名前を決めてCreateする
@@ -17,9 +18,9 @@
 2. **BOT PERMISSIONS**で以下をチェックし、URLを作成する（permissions=のところを、ivの数字に置き換えれば問題なし）
     1. **GENERAL PERMISSIONS**
     `View Audit Log`, `Manage Roles`, `Manage Channels`, `View Channels`
-    2. ** TEXT PERMISSIONS**
+    2. **TEXT PERMISSIONS**
     `Manage Messages`, `Embed Links`, `Attach Files`, `Read Message History`, `Use External Emojis`, `Add Reactions`
-    3. ** VOICE PERMISSIONS**
+    3. **VOICE PERMISSIONS**
     `Move Members`
     4. URLのpermissions=の数字が「285598928」であること
 3. 生成されたURLをコピーしてブラウザに貼り付け、Botを招待したいサーバーを選択した後、**認証**ボタンを押下しサーバーに追加できる
