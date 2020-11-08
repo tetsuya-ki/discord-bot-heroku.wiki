@@ -10,6 +10,8 @@
 2. **NewApplication**ボタンを押し、BOTの名前を決めてCreateする
 3. **Bot**タブへ移動し、**Add Bot**ボタンを押下し、Botユーザーを作成
 4. **Bot**タブのTOKENの項にある、**Copy**ボタンを押下し、トークンを取得する（.envにこれを貼り付ける！/流出させないように気をつけてください！！）
+5. **Bot**タブのPrivileged Gateway Intentsの項にある、**SERVER MEMBERS INTENT**をONにする！(これをしないと、メンバーの状況が取得できません。[FAQ](https://discordpy.readthedocs.io/ja/latest/intents.html#where-d-my-members-go))...2020/10/20あたりにDiscord API側に変更があったらしいです
+6. Save Changesを押下
 
 ## BOTアカウントの招待
 
