@@ -1,8 +1,9 @@
 # 前提
 
 1. gitについて簡単に理解していること
-2. discord Botアカウントを作成し、アクセストークンを取得していること
-3. 24時間稼働させる場合は、クレジットカードが必要（課金はされないようです。クレジットカードを登録しないと月に550時間(ほぼ23日)しか動きません。。。）
+2. discord Botアカウントを作成し、[アクセストークンを取得](/tetsuya-ki/discord-bot-heroku/wiki/Bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E6%8B%9B%E5%BE%85%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%ABBot%E3%81%AE%E8%BF%BD%E5%8A%A0%EF%BC%89#bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)していること
+3. 前述のBotアカウントが[自分の管理するDiscordのギルドに招待](/tetsuya-ki/discord-bot-heroku/wiki/Bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E6%8B%9B%E5%BE%85%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%ABBot%E3%81%AE%E8%BF%BD%E5%8A%A0%EF%BC%89#bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%8B%9B%E5%BE%85)されていること
+4. 24時間稼働させる場合は、クレジットカードが必要（課金はされないようです。クレジットカードを登録しないと月に550時間(ほぼ23日)しか動きません。。。）
 
 # herokuについて
 
@@ -23,7 +24,7 @@ https://dashboard.heroku.com/apps/
 4. [.env.sample](/tetsuya-ki/discord-bot-heroku/blob/master/cogs/modules/files/.env.sample)にある環境変数をConfig Varsに追加  
 (Settingsタブで「Config Vars」をクリックすると追加可能)  
 ＊かならず、DISCORD_TOKENのところは、予め取得しておいたトークンに書き換えてください！  
-それぞれの環境変数の意味については[Readme.mdを参照](https://github.com/tetsuya-ki/discord-bot-heroku#%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E3%81%AE%E8%AA%AC%E6%98%8E)してください
+それぞれの環境変数の意味については[Readme.mdを参照](/tetsuya-ki/discord-bot-heroku#%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E3%81%AE%E8%AA%AC%E6%98%8E)してください
 
 5. Account SettingsでGitHubと連携する  
 https://dashboard.heroku.com/account/applications
