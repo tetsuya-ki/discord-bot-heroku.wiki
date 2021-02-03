@@ -1,6 +1,6 @@
 ## インスパイア元の機能に勝っているところを無理やり上げてみるページ
 
-## discord-bot-herokuのリアクションチャンネラー機能がSlackのreacji-channeler(reacji channeler, リアク字チャンネラー)に勝っているところ
+## discord-bot-herokuのリアクションチャンネラー機能がSlackのreacji-channeler(Reacji Channeler, リアク字チャンネラー)に勝っているところ
 
 - [reacji-channeler](https://reacji-channeler.builtbyslack.com/)では[**1つの絵文字につき、1つのチャンネルしか登録できない**](https://qiita.com/akira-hamada/items/11f72b0cd92544129c33)ように見えるが、このBotのリアクションチャンネラー機能には制限がないので、**1つの絵文字で複数のチャンネルに登録可能**
 - reacji-channelerではリアク字チャンネラーを1つずつ削除する必要があるが、このBotでは一気に消す(`/rch purge`)ことができる！（嬉しいのかなぁ...）
