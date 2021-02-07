@@ -87,7 +87,9 @@ URL (or IP)*: repl.itをRunした時に立ち上がったブラウザのURL (さ
 Monitoring Interval*: every 30 minutes
 ```
 
-## 参考にしたもの
+## 参考にしたもの(参照した順)
+- Discord Pythonボットを２４時間起動します。
+  - https://qiita.com/Mamiyanonoka/items/69c967cd3af9bb057a88
 - Hosting discord.py bots on repl.it
   - https://repl.it/talk/learn/Hosting-discordpy-bots-with-replit/11008
 - Pythonとrepl.itを使って無料でDiscord Botを運用してみた ~💩をつけまくってみる~
