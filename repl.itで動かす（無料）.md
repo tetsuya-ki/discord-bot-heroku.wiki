@@ -44,7 +44,7 @@ import keep_alive
 
 # 「# AssitantBotのインスタンス化および起動処理。」というコメントの周辺、 bot〜と書かれている直前に以下の行を挿入
      # start a server
-     server.keep_alive()
+     keep_alive.keep_alive()
      bot = AssistantBot(
      # ...
 ```
