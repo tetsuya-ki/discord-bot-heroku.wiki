@@ -49,6 +49,13 @@ import keep_alive
      # ...
 ```
 
+### botやflaskの依存関係解消
+
+```sh
+pip install -r requirements.txt
+pip install flask
+```
+
 ### 起動準備＋起動
 
 1. .replitファイルに起動コマンドを記載
@@ -63,6 +70,11 @@ import keep_alive
 ![repl.it](https://i.gyazo.com/4c9c96341c32403f13d57522e4ad2680.png)  
 - 右上がflaskで作ったサーバ（このURLで1時間おきにアクセスしないとサーバーが止まる。後でuptime robotで30分おきにアクセスする）
 - 右下がbotのログ
+
+4. 注意！ 無料版ではPublicに公開されています！
+- トークンなどは公開されないように、`.replit`と同じ階層の`.env`として保管してください
+- 参考：こちらで動いてるbotが見られます  
+https://repl.it/@tetsuyaki/discord-bot-heroku
 
 ### uptime robotでアクセス
 
