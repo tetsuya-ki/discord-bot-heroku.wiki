@@ -26,7 +26,7 @@
 
 My replsにコピーされる
 
-###　poetryを使えるようにする
+### poetryを使えるようにする
 
 `pip install poetry`
 
