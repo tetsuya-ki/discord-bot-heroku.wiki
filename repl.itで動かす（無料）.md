@@ -21,7 +21,7 @@
 
 ### repl.itのFork機能でやる
 
-下記リンクを開き、右の方にある「Fork」というボタンを押す。
+下記リンクを開き、右の方にある「Fork」というボタンを押す。  
 <https://replit.com/@tetsuyaki/discord-bot-heroku#readme.md>
 
 My replsにコピーされる
