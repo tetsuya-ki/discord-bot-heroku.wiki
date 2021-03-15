@@ -17,7 +17,33 @@
 - 前述のBotアカウントが自分の管理するDiscordのギルドに招待されていること
 - repl.itとGitHub連携でソースをもってくること
 
-## 手順
+## 手順(簡単)
+
+### repl.itのFork機能でやる
+
+下記リンクを開き、右の方にある「Fork」というボタンを押す。
+<https://replit.com/@tetsuyaki/discord-bot-heroku#readme.md>
+
+My replsにコピーされる
+
+###　poetryを使えるようにする
+
+`pip install poetry`
+
+### start.shの実行権限を与える
+
+Consuleで下記コマンドを実行する
+`chmod 755 start.sh`
+
+### 起動準備＋起動の２．以降はおなじ（.envの作成から）
+
+＊.replitファイルの修正は不要
+
+## 手順(自分でやる)
+
+### 注意！ ここに書いた内容は`for-replit`ブランチで対応済。ブランチ切り替えで対応してください
+
+<https://github.com/tetsuya-ki/discord-bot-heroku/tree/for-replit>
 
 ### keep_alive.pyを作成
 - uptime robotからアクセスされるサーバーをflaskで作成
