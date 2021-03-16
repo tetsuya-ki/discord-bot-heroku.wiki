@@ -111,7 +111,7 @@ https://repl.it/@tetsuyaki/discord-bot-heroku
 ```text
 Friendly Name*: すきな名前
 URL (or IP)*: repl.itをRunした時に立ち上がったブラウザのURL (さっきの画像の場合：「https://discord-bot-heroku.tetsuyaki.repl.co」)
-Monitoring Interval*: every 30 minutes
+Monitoring Interval*: every 5 minutes
 ```
 
 ## 参考にしたもの(参照した順)
