@@ -30,10 +30,9 @@ My replsにコピーされる
 
 `pip install poetry`
 
-### 起動準備 以降はおなじ（.envの作成から）
+### 起動準備 以降はおなじ
 
-[次の手順に移動](#起動準備起動)
-＊.replitファイルの修正は不要
+[次の手順に移動](#起動準備)
 
 ## 手順(自分でやる)
 
@@ -103,7 +102,7 @@ import keep_alive
 
 ### 起動
 
-2. [.envファイル](https://docs.repl.it/repls/secret-keys)にDiscordのBotトークンを記載(必ず、直下(.replitファイルがあるのと同じところ)に配置すること！)  
+1. [.envファイル](https://docs.repl.it/repls/secret-keys)にDiscordのBotトークンを記載(必ず、直下(.replitファイルがあるのと同じところ)に配置すること！)  
 ＊深い階層に置いたら普通に公開されててびっくりしました...(secret modeで念の為怪しいファイルが公開されてないか確認したほうがいいと思います)
 
 ![Add file](https://i.gyazo.com/7ae6cc1018ec1c4f696b8650095420ed.png)
@@ -112,12 +111,12 @@ import keep_alive
 - 中身は、`cogs/modules/files/.env.sample`からコピーして持ってくる  少なくとも、DISCORD_TOKENは変更すること！（あなたのトークンに！）
 ![.env.sample](https://i.gyazo.com/648484d99a9735dc5df53a39d072a48d.png)
 
-3. Runボタンをクリックし、Botを起動する
+2. Runボタンをクリックし、Botを起動する
 ![repl.it](https://i.gyazo.com/4c9c96341c32403f13d57522e4ad2680.png)  
 - 右上がflaskで作ったサーバ（このURLで1時間?おきにアクセスしないとサーバーが止まる。後でuptime robotで**5分おきにアクセス**する）
 - 右下がbotのログ
 
-4. 注意！ **無料版ではPublicに公開**されています！
+3. 注意！ **無料版ではPublicに公開**されています！
 - トークンなどは公開されないように、`.replit`と同じ階層の`.env`として保管してください
 - 参考：こちらで動いてるbotが見られます  
 https://repl.it/@tetsuyaki/discord-bot-heroku
