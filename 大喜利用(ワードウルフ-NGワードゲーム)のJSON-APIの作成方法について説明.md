@@ -6,6 +6,6 @@ Scrapboxで説明しています(ワードウルフ/NGワードゲームも同�
 
 1. Spreadsheetを編集する(お題や回答を編集)
 
-1. Google Scriptを追加
+1. Google Apps Scriptを追加
 
-1. Google Scriptでウェブアプリをデプロイする
+1. Google Apps Scriptでウェブアプリをデプロイする
