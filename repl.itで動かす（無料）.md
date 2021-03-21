@@ -30,23 +30,23 @@ My replsにコピーされる
 
 `pip install poetry`
 
-### start.shの実行権限を与える
-
-Consuleで下記コマンドを実行する  
-`chmod 755 start.sh`
-
-### 起動準備＋起動の２．以降はおなじ（.envの作成から）
+### 起動準備 以降はおなじ（.envの作成から）
 
 [次の手順に移動](#起動準備起動)
 ＊.replitファイルの修正は不要
 
 ## 手順(自分でやる)
 
-### 注意！ ここに書いた内容は`for-replit`ブランチで対応済。ブランチ切り替えで対応してください
+### repl.itで新しいreplを作成する
 
-<https://github.com/tetsuya-ki/discord-bot-heroku/tree/for-replit>
+![new repl](https://gyazo.com/5a33166f70dfb8b1e2a7fe04fcc49bcc.png)
 
-### keep_alive.pyを作成
+### shellタブにし、`git clone`でブランチを指定してクローンする
+
+`git clone -b for-replit https://github.com/tetsuya-ki/discord-bot-heroku`
+
+
+#### keep_alive.pyを作成(上記ブランチで対応済のため、不要)
 - uptime robotからアクセスされるサーバーをflaskで作成
 ```python:keep_alive.py
 # file name is keep_alive.py
@@ -63,7 +63,7 @@ def keep_alive():
     server.start()
 ```
 
-### assitantbot.pyを修正(前項で作成したflaskを起動する)
+#＃## assitantbot.pyを修正(前項で作成したflaskを起動する)(上記ブランチで対応済のため、不要)
 
 ```python:assitantbot.py
 # 先頭に下記を追加
@@ -76,29 +76,48 @@ import keep_alive
      # ...
 ```
 
-### botやflaskの依存関係解消
+#### botやflaskの依存関係解消(上記ブランチで対応済のため、不要)
 
-```sh
-pip install -r requirements.txt
-pip install flask
+- 依存関係については`poetry`で対応(他だと思うように動かなかったため)
+
+
+### ディレクトリ階層が違う点について対処など
+
+```shell
+ ~/test-dbh$ rm main.py 
+ ~/test-dbh$ cd discord-bot-heroku/
+ ~/test-dbh/discord-bot-heroku$ mv * ../
+ ~/test-dbh/discord-bot-heroku$ mv .* ../
+ ~/test-dbh/discord-bot-heroku$ cd ..
+ ~/test-dbh$ rmdir discord-bot-heroku/
 ```
 
-### 起動準備＋起動
+![prepare](https://i.gyazo.com/3d288178edcd6834a6b44411f612f337.png)
 
-1. .replitファイルに起動コマンドを記載
-```.sh:.replit
- language = "python3"
- run = "python assitantbot.py"
-```
+### 起動準備
+
+#### start.shの実行権限を与える
+
+- ConsuleかShellで下記コマンドを実行する  
+`chmod 755 start.sh`
+
+### 起動
+
 2. [.envファイル](https://docs.repl.it/repls/secret-keys)にDiscordのBotトークンを記載(必ず、直下(.replitファイルがあるのと同じところ)に配置すること！)  
 ＊深い階層に置いたら普通に公開されててびっくりしました...(secret modeで念の為怪しいファイルが公開されてないか確認したほうがいいと思います)
 
+![Add file](https://i.gyazo.com/7ae6cc1018ec1c4f696b8650095420ed.png)
+![file name is .env](https://i.gyazo.com/c1dc4b5324f0da993ef80665acabcb1e.png)
+
+- 中身は、`cogs/modules/files/.env.sample`からコピーして持ってくる  少なくとも、DISCORD_TOKENは変更すること！（あなたのトークンに！）
+![.env.sample](https://i.gyazo.com/648484d99a9735dc5df53a39d072a48d.png)
+
 3. Runボタンをクリックし、Botを起動する
 ![repl.it](https://i.gyazo.com/4c9c96341c32403f13d57522e4ad2680.png)  
-- 右上がflaskで作ったサーバ（このURLで1時間おきにアクセスしないとサーバーが止まる。後でuptime robotで30分おきにアクセスする）
+- 右上がflaskで作ったサーバ（このURLで1時間?おきにアクセスしないとサーバーが止まる。後でuptime robotで**5分おきにアクセス**する）
 - 右下がbotのログ
 
-4. 注意！ 無料版ではPublicに公開されています！
+4. 注意！ **無料版ではPublicに公開**されています！
 - トークンなどは公開されないように、`.replit`と同じ階層の`.env`として保管してください
 - 参考：こちらで動いてるbotが見られます  
 https://repl.it/@tetsuyaki/discord-bot-heroku
