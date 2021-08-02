@@ -62,7 +62,7 @@ def keep_alive():
     server.start()
 ```
 
-#＃## assitantbot.pyを修正(前項で作成したflaskを起動する)(上記ブランチで対応済のため、不要)
+#### assitantbot.pyを修正(前項で作成したflaskを起動する)(上記ブランチで対応済のため、不要)
 
 ```python:assitantbot.py
 # 先頭に下記を追加
@@ -102,14 +102,9 @@ import keep_alive
 
 ### 起動
 
-1. [.envファイル](https://docs.repl.it/repls/secret-keys)にDiscordのBotトークンを記載(必ず、直下(.replitファイルがあるのと同じところ)に配置すること！)  
-＊深い階層に置いたら普通に公開されててびっくりしました...(secret modeで念の為怪しいファイルが公開されてないか確認したほうがいいと思います)
-
-![Add file](https://i.gyazo.com/7ae6cc1018ec1c4f696b8650095420ed.png)
-![file name is .env](https://i.gyazo.com/c1dc4b5324f0da993ef80665acabcb1e.png)
-
-- 中身は、`cogs/modules/files/.env.sample`からコピーして持ってくる  少なくとも、DISCORD_TOKENは変更すること！（あなたのトークンに！）
-![.env.sample](https://i.gyazo.com/648484d99a9735dc5df53a39d072a48d.png)
+--1. [.envファイル](https://docs.repl.it/repls/secret-keys)にあるものを、[Env](https://docs.replit.com/programming-ide/storing-sensitive-information-environment-variables)に記載していく
+- DiscordのBotトークンを記載は必須です!!
+![Replit's Env](https://docs.replit.com/images/repls/env-variables.png)
 
 2. Runボタンをクリックし、Botを起動する
 ![repl.it](https://i.gyazo.com/4c9c96341c32403f13d57522e4ad2680.png)  
@@ -117,7 +112,6 @@ import keep_alive
 - 右下がbotのログ
 
 3. 注意！ **無料版ではPublicに公開**されています！
-- トークンなどは公開されないように、`.replit`と同じ階層の`.env`として保管してください
 - 参考：こちらで動いてるbotが見られます  
 https://repl.it/@tetsuyaki/discord-bot-heroku
 
