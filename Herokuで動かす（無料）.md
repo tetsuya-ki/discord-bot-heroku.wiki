@@ -4,7 +4,7 @@
 2. discord Botアカウントを作成し、[アクセストークンを取得](/tetsuya-ki/discord-bot-heroku/wiki/Bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E6%8B%9B%E5%BE%85%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%ABBot%E3%81%AE%E8%BF%BD%E5%8A%A0%EF%BC%89#bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)していること
 3. 前述のBotアカウントが[自分の管理するDiscordのギルドに招待](/tetsuya-ki/discord-bot-heroku/wiki/Bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E6%8B%9B%E5%BE%85%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%ABBot%E3%81%AE%E8%BF%BD%E5%8A%A0%EF%BC%89#bot%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%8B%9B%E5%BE%85)されていること
 4. 24時間稼働させる場合は、クレジットカードが必要（課金はされないようです。クレジットカードを登録しないと月に550時間(ほぼ23日)しか動きません。。。）
-5. [Herokuを利用して無料でアプリを開発](https://jp.heroku.com/free)にありますが、2022/10/28で無料でアプリを動かすことはできなくなります。
+5. [Herokuを利用して無料でアプリを開発](https://jp.heroku.com/free)にありますが、2022/11/28で無料でアプリを動かすことはできなくなります。
 
 # herokuについて
 
